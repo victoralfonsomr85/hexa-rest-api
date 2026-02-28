@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\HexaRestApi.Domain\HexaRestApi.Domain.csproj" />
+    <ProjectReference Include="..\HexaRestApi.Infrastructure\HexaRestApi.Infrastructure.csproj" />
+    <ProjectReference Include="..\HexaRestApi.Application\HexaRestApi.Application.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
